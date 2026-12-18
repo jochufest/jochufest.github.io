@@ -46,7 +46,7 @@ const CONFIG = {
     ventana: "fotos/ventana.jpg",          // foto de la ventanilla del pase
     postalEjemplo: "fotos/postal-ejemplo.jpg",
     dressCode: "fotos/dresscode.jpg",      // foto de la sección Equipaje
-    galeria: ["fotos/book01.jpg","fotos/book02.jpg","fotos/book03.jpg","fotos/book04.jpg","fotos/book05.jpg","fotos/book06.jpg","fotos/book07.jpg","fotos/book08.jpg","fotos/book09.jpg","fotos/book10.jpg","fotos/book11.jpg","fotos/book12.jpg","fotos/book13.jpg","fotos/book14.jpg","fotos/book15.jpg","fotos/book16.jpg"]
+    galeria: ["fotos/book01.jpg","fotos/book02.jpg","fotos/book03.jpg","fotos/book04.jpg","fotos/book05.jpg","fotos/book06.jpg","fotos/book07.jpg","fotos/book08.jpg","fotos/book09.jpg","fotos/book10.jpg","fotos/book11.jpg","fotos/book12.jpg","fotos/book13.jpg","fotos/book14.jpg","fotos/book15.jpg","fotos/book16.jpg","fotos/book17.jpg"]
   },
   faq: [
     ["¿A qué hora empieza y termina?", "HORARIO"],
@@ -88,10 +88,10 @@ html{scroll-padding-top:20px;scroll-behavior:smooth}
 <style>
 .draft{background:var(--lila);color:#3A1236;font:600 13px/1.4 "DM Sans";padding:8px 16px;text-align:center}
 .hero{position:relative;background:var(--night);overflow:hidden}
-.sky{position:relative;height:min(82vh,700px);min-height:480px}
-.sky img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 82%}
-@media (min-aspect-ratio:1/1){.sky{height:min(100vh,66vw)}.sky img{object-position:50% 72%}}
-.sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(rgba(28,14,46,0),var(--night))}
+.sky{position:relative;height:100vw;max-height:720px}
+.sky img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%}
+@media (min-width:700px){.sky{height:66.6vw;max-height:none}.sky img{object-position:50% 50%}}
+.sky::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;background:linear-gradient(rgba(28,14,46,0),var(--night))}
 .tow{position:absolute;top:clamp(14px,3.5vw,36px);left:clamp(10px,4vw,60px);display:flex;align-items:center;animation:fly 1.6s ease-out both}
 .tow svg{flex:none;width:clamp(54px,13vw,88px);height:auto}
 .rope{flex:0 0 clamp(10px,4vw,40px);height:1.5px;background:var(--ivory)}
@@ -156,7 +156,7 @@ html{scroll-padding-top:20px;scroll-behavior:smooth}
   <h2>La fiesta</h2>
   <p class="note" id="fechaLarga"></p>
   <div class="vgrid">
-  <div class="window"><img id="wImg" alt="Jose mirando por una ventana"></div>
+  <div class="window"><img id="wImg" alt="Jose con top y pantalón negros"></div>
   <div class="pass">
     <div class="pf" id="passF"></div>
     <div class="stub"><div class="xv">XV</div>
