@@ -19,11 +19,11 @@ const CONFIG = {
   marca: "JOCHU FEST",
   vuelo: "JF 015",
   frasePortada: "Vuelo JF 015: despegó el 4 de enero de 2012 y después de 15 años de viaje aterriza en la pista de baile",
-  fechaISO: "2027-01-08T23:00:00-03:00",
+  fechaISO: "2027-01-08T23:30:00-03:00",
   finISO: "2027-01-09T04:00:00-03:00",
   fechaTexto: "Viernes 8 de enero de 2027",
   fechaCorta: "VIE 08 ENE 27",
-  horario: "23 a 4 h",
+  horario: "23:30 a 4 h",
   lugar: {
     nombre: "Atlantis Disco",
     direccion: "25 de Mayo 1501 – San Francisco, Córdoba",
@@ -379,7 +379,7 @@ tick(); setInterval(tick, 1000);
 $('#fechaLarga').textContent = C.fechaTexto + ' · ' + C.horario;
 $('#passF').innerHTML = [
   ['PASAJERO/A', 'Invitado/a de Jose'], ['VUELO', esc(C.vuelo)],
-  ['FECHA', esc(C.fechaCorta)], ['EMBARQUE', '23:00 → 04:00'],
+  ['FECHA', esc(C.fechaCorta)], ['EMBARQUE', '23:30 → 04:00'],
   ['PUERTA', esc(L.nombre) + ' · ' + esc(L.direccion), 'w']
 ].map(([k, v, w]) => `<div class="${w || ''}"><small>${k}</small><b>${v}</b></div>`).join('');
 
